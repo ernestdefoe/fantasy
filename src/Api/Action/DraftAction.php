@@ -2,9 +2,8 @@
 
 namespace ErnestDefoe\Fantasy\Api\Action;
 
-use ErnestDefoe\Fantasy\League;
 use ErnestDefoe\Fantasy\Franchise;
-use ErnestDefoe\Fantasy\RosterSpot;
+use ErnestDefoe\Fantasy\League;
 use ErnestDefoe\Fantasy\Service\Draft;
 use Flarum\Api\Context;
 use Flarum\Locale\TranslatorInterface;
